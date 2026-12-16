@@ -1,6 +1,35 @@
 {
     "Signature Brew": {},
-    "Pretty Decent": {},
+    "Pretty Decent": {
+        "2026-12-21": {
+            "time_text_sun_to_sat": "2:00 – 7:00 pm",
+            "time_text_sun_to_sat_24h": "14:00–19:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 1,
+                        "hour": 14,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 21
+                        }
+                    },
+                    "close": {
+                        "day": 1,
+                        "hour": 19,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 21
+                        }
+                    }
+                }
+            ]
+        }
+    },
     "Hackney Church": {},
     "Exale": {},
     "Blackhorse Wines": {},
