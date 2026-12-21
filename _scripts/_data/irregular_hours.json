@@ -32,6 +32,11 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Pretty Decent": {
@@ -123,6 +128,11 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Hackney Church": {
@@ -158,6 +168,11 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Exale": {
@@ -167,6 +182,11 @@
             "periods": []
         },
         "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-26": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -187,6 +207,34 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "12:00 – 11:00 pm",
+            "time_text_sun_to_sat_24h": "12:00–23:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 6,
+                        "hour": 12,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 26
+                        }
+                    },
+                    "close": {
+                        "day": 6,
+                        "hour": 23,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 26
+                        }
+                    }
+                }
+            ]
         }
     },
     "Tavern on the Hill": {},
@@ -246,10 +294,43 @@
                     }
                 }
             ]
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "11:00 am – 11:00 pm",
+            "time_text_sun_to_sat_24h": "11:00–23:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 6,
+                        "hour": 11,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 26
+                        }
+                    },
+                    "close": {
+                        "day": 6,
+                        "hour": 23,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 26
+                        }
+                    }
+                }
+            ]
         }
     },
     "Pressure Drop": {
         "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-26": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
