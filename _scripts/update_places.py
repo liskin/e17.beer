@@ -176,7 +176,7 @@ def extract_weekday_descriptions(
 
 
 def extract_weekday_periods(opening_hours_obj: Place.OpeningHours) -> list[list[Place.OpeningHours.Period]]:
-    if not opening_hours_obj or not opening_hours_obj.periods:
+    if not opening_hours_obj or not isinstance(opening_hours_obj.periods, Iterable):
         raise RuntimeError("No periods available.")
 
     weekday_periods: list[list[Place.OpeningHours.Period]] = [[] for _ in range(7)]
