@@ -133,6 +133,34 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-27": {
+            "time_text_sun_to_sat": "12:00 – 9:00 pm",
+            "time_text_sun_to_sat_24h": "12:00–21:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 0,
+                        "hour": 12,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 27
+                        }
+                    },
+                    "close": {
+                        "day": 0,
+                        "hour": 21,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 27
+                        }
+                    }
+                }
+            ]
         }
     },
     "Hackney Church": {
@@ -173,6 +201,11 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-27": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Exale": {
@@ -187,6 +220,11 @@
             "periods": []
         },
         "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-27": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -231,6 +269,34 @@
                             "year": 2026,
                             "month": 12,
                             "day": 26
+                        }
+                    }
+                }
+            ]
+        },
+        "2026-12-27": {
+            "time_text_sun_to_sat": "12:00 – 10:00 pm",
+            "time_text_sun_to_sat_24h": "12:00–22:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 0,
+                        "hour": 12,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 27
+                        }
+                    },
+                    "close": {
+                        "day": 0,
+                        "hour": 22,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 27
                         }
                     }
                 }
