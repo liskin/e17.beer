@@ -467,30 +467,15 @@
                     "lat": 51.595413199999996,
                     "lng": -0.043168
                 },
-                "keyframe_periods": [
-                    {
-                        "open": 78.5714,
-                        "close": 85.119
-                    },
-                    {
-                        "open": 92.8571,
-                        "close": 99.4048
-                    }
-                ],
+                "keyframe_periods": [],
                 "day_sort_values": [
                     null,
                     null,
                     null,
                     null,
                     null,
-                    {
-                        "open": 78.5714,
-                        "close": 85.119
-                    },
-                    {
-                        "open": 92.8571,
-                        "close": 99.4048
-                    }
+                    null,
+                    null
                 ],
                 "current_schedule": {
                     "time_text_sun_to_sat": [
@@ -499,8 +484,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "12:00 – 11:00 pm",
-                        "12:00 – 11:00 pm"
+                        "Closed",
+                        "Closed"
                     ],
                     "time_text_sun_to_sat_24h": [
                         "Closed",
@@ -508,8 +493,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "12:00–23:00",
-                        "12:00–23:00"
+                        "Closed",
+                        "Closed"
                     ]
                 },
                 "regular_schedule": {
@@ -620,63 +605,34 @@
                     "lat": 51.595348699999995,
                     "lng": -0.042222699999999995
                 },
-                "keyframe_periods": [
-                    {
-                        "open": 7.1429,
-                        "close": 12.5
-                    },
-                    {
-                        "open": 66.6667,
-                        "close": 70.2381
-                    },
-                    {
-                        "open": 80.9524,
-                        "close": 85.119
-                    },
-                    {
-                        "open": 92.8571,
-                        "close": 99.4048
-                    }
-                ],
+                "keyframe_periods": [],
                 "day_sort_values": [
-                    {
-                        "open": 7.1429,
-                        "close": 12.5
-                    },
                     null,
                     null,
                     null,
-                    {
-                        "open": 66.6667,
-                        "close": 70.2381
-                    },
-                    {
-                        "open": 80.9524,
-                        "close": 85.119
-                    },
-                    {
-                        "open": 92.8571,
-                        "close": 99.4048
-                    }
+                    null,
+                    null,
+                    null,
+                    null
                 ],
                 "current_schedule": {
                     "time_text_sun_to_sat": [
-                        "12:00 – 9:00 pm",
                         "Closed",
                         "Closed",
                         "Closed",
-                        "4:00 – 10:00 pm",
-                        "4:00 – 11:00 pm",
-                        "12:00 – 11:00 pm"
+                        "Closed",
+                        "Closed",
+                        "Closed",
+                        "Closed"
                     ],
                     "time_text_sun_to_sat_24h": [
-                        "12:00–21:00",
                         "Closed",
                         "Closed",
                         "Closed",
-                        "16:00–22:00",
-                        "16:00–23:00",
-                        "12:00–23:00"
+                        "Closed",
+                        "Closed",
+                        "Closed",
+                        "Closed"
                     ]
                 },
                 "regular_schedule": {

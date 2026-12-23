@@ -287,7 +287,18 @@
         }
     },
     "Blackhorse Wines": {},
-    "Renegade": {},
+    "Renegade": {
+        "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        }
+    },
     "40ft": {
         "2026-12-24": {
             "time_text_sun_to_sat": "Closed",
@@ -310,7 +321,28 @@
             "periods": []
         }
     },
-    "East London Brewing": {},
+    "East London Brewing": {
+        "2026-12-24": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-27": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        }
+    },
     "Burnt Faith": {},
     "Big Penny": {
         "2026-12-24": {
