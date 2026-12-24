@@ -217,6 +217,34 @@
                     }
                 }
             ]
+        },
+        "2026-12-29": {
+            "time_text_sun_to_sat": "2:00 – 7:00 pm",
+            "time_text_sun_to_sat_24h": "14:00–19:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 2,
+                        "hour": 14,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 29
+                        }
+                    },
+                    "close": {
+                        "day": 2,
+                        "hour": 19,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 29
+                        }
+                    }
+                }
+            ]
         }
     },
     "Hackney Church": {
@@ -511,6 +539,56 @@
             "periods": []
         }
     },
-    "Blondies Taproom": {},
-    "Chevy's Pizza (Yonder)": {}
+    "Blondies Taproom": {
+        "2026-12-24": {
+            "time_text_sun_to_sat": "3:00 – 10:00 pm",
+            "time_text_sun_to_sat_24h": "15:00–22:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 15,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 24
+                        }
+                    },
+                    "close": {
+                        "day": 4,
+                        "hour": 22,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 24
+                        }
+                    }
+                }
+            ]
+        },
+        "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        }
+    },
+    "Chevy's Pizza (Yonder)": {
+        "2026-12-24": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        }
+    }
 }

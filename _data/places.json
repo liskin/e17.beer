@@ -135,6 +135,10 @@
                         "close": 25.5952
                     },
                     {
+                        "open": 36.9048,
+                        "close": 39.881
+                    },
+                    {
                         "open": 52.381,
                         "close": 56.5476
                     },
@@ -152,7 +156,10 @@
                         "open": 22.619,
                         "close": 25.5952
                     },
-                    null,
+                    {
+                        "open": 36.9048,
+                        "close": 39.881
+                    },
                     {
                         "open": 52.381,
                         "close": 56.5476
@@ -168,7 +175,7 @@
                     "time_text_sun_to_sat": [
                         "12:00 – 9:00 pm",
                         "2:00 – 7:00 pm",
-                        "Closed",
+                        "2:00 – 7:00 pm",
                         "4:00 – 11:00 pm",
                         "12:00 – 4:00 pm",
                         "Closed",
@@ -177,7 +184,7 @@
                     "time_text_sun_to_sat_24h": [
                         "12:00–21:00",
                         "14:00–19:00",
-                        "Closed",
+                        "14:00–19:00",
                         "16:00–23:00",
                         "12:00–16:00",
                         "Closed",
@@ -1212,15 +1219,7 @@
                     },
                     {
                         "open": 66.0714,
-                        "close": 70.8333
-                    },
-                    {
-                        "open": 80.3571,
-                        "close": 85.119
-                    },
-                    {
-                        "open": 91.0714,
-                        "close": 99.4048
+                        "close": 70.2381
                     }
                 ],
                 "day_sort_values": [
@@ -1236,16 +1235,10 @@
                     },
                     {
                         "open": 66.0714,
-                        "close": 70.8333
+                        "close": 70.2381
                     },
-                    {
-                        "open": 80.3571,
-                        "close": 85.119
-                    },
-                    {
-                        "open": 91.0714,
-                        "close": 99.4048
-                    }
+                    null,
+                    null
                 ],
                 "current_schedule": {
                     "time_text_sun_to_sat": [
@@ -1253,18 +1246,18 @@
                         "Closed",
                         "Closed",
                         "3:00 – 11:00 pm",
-                        "3:00 – 11:00 pm",
-                        "3:00 – 11:00 pm",
-                        "9:00 am – 11:00 pm"
+                        "3:00 – 10:00 pm",
+                        "Closed",
+                        "Closed"
                     ],
                     "time_text_sun_to_sat_24h": [
                         "09:00–22:00",
                         "Closed",
                         "Closed",
                         "15:00–23:00",
-                        "15:00–23:00",
-                        "15:00–23:00",
-                        "09:00–23:00"
+                        "15:00–22:00",
+                        "Closed",
+                        "Closed"
                     ]
                 },
                 "regular_schedule": {
@@ -1306,29 +1299,14 @@
                     "lat": 51.589601099999996,
                     "lng": -0.0406982
                 },
-                "keyframe_periods": [
-                    {
-                        "open": 67.2619,
-                        "close": 70.2381
-                    },
-                    {
-                        "open": 81.5476,
-                        "close": 84.5238
-                    }
-                ],
+                "keyframe_periods": [],
                 "day_sort_values": [
                     null,
                     null,
                     null,
                     null,
-                    {
-                        "open": 67.2619,
-                        "close": 70.2381
-                    },
-                    {
-                        "open": 81.5476,
-                        "close": 84.5238
-                    },
+                    null,
+                    null,
                     null
                 ],
                 "current_schedule": {
@@ -1337,8 +1315,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "5:00 – 10:00 pm",
-                        "5:00 – 10:00 pm",
+                        "Closed",
+                        "Closed",
                         "Closed"
                     ],
                     "time_text_sun_to_sat_24h": [
@@ -1346,8 +1324,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "17:00–22:00",
-                        "17:00–22:00",
+                        "Closed",
+                        "Closed",
                         "Closed"
                     ]
                 },
