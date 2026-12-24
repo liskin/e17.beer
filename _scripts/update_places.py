@@ -234,26 +234,26 @@ def process_irregular_hours(
                 current_time_text_24h = irregular_hours[isoformat]["time_text_sun_to_sat_24h"]
                 current_periods_dicts = irregular_hours[isoformat]["periods"]
                 current_periods = [Place.OpeningHours.Period(p) for p in current_periods_dicts]
-
-                # Warn if the API current hours differ
-                api_current_time_text = current_time_texts[weekday]
-                if current_time_text != api_current_time_text and not (
-                    current_time_text is not None
-                    and api_current_time_text is not None
-                    and re.search(r"\b" + re.escape(current_time_text) + r"\b", api_current_time_text)
-                    # the following is considered okay:
-                    #   api_current_time_text: 12:00 – 2:00 am, 12:00 – 8:00 pm
-                    #   current_time_text:                      12:00 – 8:00 pm
-                ):
-                    logging.warning(
-                        "Using stored irregular %s, cf. current %s",
-                        fmt(current_periods),
-                        fmt(current_weekday_periods[weekday]),
-                    )
             else:
                 current_time_text = regular_time_text
                 current_time_text_24h = regular_time_text_24h
                 current_periods = regular_periods
+
+            # Warn if the API current hours differ
+            api_current_time_text = current_time_texts[weekday]
+            if current_time_text != api_current_time_text and not (
+                current_time_text is not None
+                and api_current_time_text is not None
+                and re.search(r"\b" + re.escape(current_time_text) + r"\b", api_current_time_text)
+                # the following is considered okay:
+                #   api_current_time_text: 12:00 – 2:00 am, 12:00 – 8:00 pm
+                #   current_time_text:                      12:00 – 8:00 pm
+            ):
+                logging.warning(
+                    "Using stored irregular %s, cf. current %s",
+                    fmt(current_periods),
+                    fmt(current_weekday_periods[weekday]),
+                )
 
         # neither today nor the last day - current hours won't be truncated, use them and persist
         elif 0 < i < 6:
