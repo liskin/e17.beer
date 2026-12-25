@@ -38,8 +38,8 @@
                         "close": 57.1429
                     },
                     {
-                        "open": 64.2857,
-                        "close": 68.4524
+                        "open": 66.6667,
+                        "close": 71.4286
                     }
                 ],
                 "day_sort_values": [
@@ -60,8 +60,8 @@
                         "close": 57.1429
                     },
                     {
-                        "open": 64.2857,
-                        "close": 68.4524
+                        "open": 66.6667,
+                        "close": 71.4286
                     },
                     null,
                     null
@@ -72,7 +72,7 @@
                         "12:00 – 11:00 pm",
                         "4:00 pm – 12:00 am",
                         "4:00 pm – 12:00 am",
-                        "12:00 – 7:00 pm",
+                        "4:00 pm – 12:00 am",
                         "Closed",
                         "Closed"
                     ],
@@ -81,7 +81,7 @@
                         "12:00–23:00",
                         "16:00–00:00",
                         "16:00–00:00",
-                        "12:00–19:00",
+                        "16:00–00:00",
                         "Closed",
                         "Closed"
                     ]
@@ -143,8 +143,8 @@
                         "close": 56.5476
                     },
                     {
-                        "open": 64.2857,
-                        "close": 66.6667
+                        "open": 66.6667,
+                        "close": 70.8333
                     }
                 ],
                 "day_sort_values": [
@@ -165,8 +165,8 @@
                         "close": 56.5476
                     },
                     {
-                        "open": 64.2857,
-                        "close": 66.6667
+                        "open": 66.6667,
+                        "close": 70.8333
                     },
                     null,
                     null
@@ -177,7 +177,7 @@
                         "2:00 – 7:00 pm",
                         "2:00 – 7:00 pm",
                         "4:00 – 11:00 pm",
-                        "12:00 – 4:00 pm",
+                        "4:00 – 11:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -186,7 +186,7 @@
                         "14:00–19:00",
                         "14:00–19:00",
                         "16:00–23:00",
-                        "12:00–16:00",
+                        "16:00–23:00",
                         "Closed",
                         "Closed"
                     ]
@@ -232,25 +232,18 @@
                 },
                 "keyframe_periods": [
                     {
-                        "open": 52.9762,
-                        "close": 57.1429
-                    },
-                    {
-                        "open": 64.2857,
-                        "close": 70.2381
+                        "open": 67.2619,
+                        "close": 71.4286
                     }
                 ],
                 "day_sort_values": [
                     null,
                     null,
                     null,
+                    null,
                     {
-                        "open": 52.9762,
-                        "close": 57.1429
-                    },
-                    {
-                        "open": 64.2857,
-                        "close": 70.2381
+                        "open": 67.2619,
+                        "close": 71.4286
                     },
                     null,
                     null
@@ -260,8 +253,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
+                        "Closed",
                         "5:00 pm – 12:00 am",
-                        "12:00 – 10:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -269,8 +262,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
+                        "Closed",
                         "17:00–00:00",
-                        "12:00–22:00",
                         "Closed",
                         "Closed"
                     ]
@@ -314,13 +307,21 @@
                     "lat": 51.5932337,
                     "lng": -0.0414756
                 },
-                "keyframe_periods": [],
+                "keyframe_periods": [
+                    {
+                        "open": 66.6667,
+                        "close": 70.8333
+                    }
+                ],
                 "day_sort_values": [
                     null,
                     null,
                     null,
                     null,
-                    null,
+                    {
+                        "open": 66.6667,
+                        "close": 70.8333
+                    },
                     null,
                     null
                 ],
@@ -330,7 +331,7 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
+                        "4:00 – 11:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -339,7 +340,7 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
+                        "16:00–23:00",
                         "Closed",
                         "Closed"
                     ]
@@ -543,13 +544,28 @@
                     "lat": 51.5957661,
                     "lng": -0.041589299999999996
                 },
-                "keyframe_periods": [],
+                "keyframe_periods": [
+                    {
+                        "open": 52.9762,
+                        "close": 56.5476
+                    },
+                    {
+                        "open": 67.2619,
+                        "close": 70.8333
+                    }
+                ],
                 "day_sort_values": [
                     null,
                     null,
                     null,
-                    null,
-                    null,
+                    {
+                        "open": 52.9762,
+                        "close": 56.5476
+                    },
+                    {
+                        "open": 67.2619,
+                        "close": 70.8333
+                    },
                     null,
                     null
                 ],
@@ -558,8 +574,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
-                        "Closed",
+                        "5:00 – 11:00 pm",
+                        "5:00 – 11:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -567,8 +583,8 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
-                        "Closed",
+                        "17:00–23:00",
+                        "17:00–23:00",
                         "Closed",
                         "Closed"
                     ]
@@ -612,13 +628,21 @@
                     "lat": 51.595348699999995,
                     "lng": -0.042222699999999995
                 },
-                "keyframe_periods": [],
+                "keyframe_periods": [
+                    {
+                        "open": 66.6667,
+                        "close": 70.2381
+                    }
+                ],
                 "day_sort_values": [
                     null,
                     null,
                     null,
                     null,
-                    null,
+                    {
+                        "open": 66.6667,
+                        "close": 70.2381
+                    },
                     null,
                     null
                 ],
@@ -628,7 +652,7 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
+                        "4:00 – 10:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -637,7 +661,7 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
+                        "16:00–22:00",
                         "Closed",
                         "Closed"
                     ]
@@ -797,6 +821,10 @@
                         "close": 56.5476
                     },
                     {
+                        "open": 64.2857,
+                        "close": 70.8333
+                    },
+                    {
                         "open": 92.8571,
                         "close": 99.4048
                     }
@@ -818,7 +846,10 @@
                         "open": 50.0,
                         "close": 56.5476
                     },
-                    null,
+                    {
+                        "open": 64.2857,
+                        "close": 70.8333
+                    },
                     null,
                     {
                         "open": 92.8571,
@@ -831,7 +862,7 @@
                         "12:00 – 11:00 pm",
                         "12:00 – 11:00 pm",
                         "12:00 – 11:00 pm",
-                        "Closed",
+                        "12:00 – 11:00 pm",
                         "Closed",
                         "12:00 – 11:00 pm"
                     ],
@@ -840,7 +871,7 @@
                         "12:00–23:00",
                         "12:00–23:00",
                         "12:00–23:00",
-                        "Closed",
+                        "12:00–23:00",
                         "Closed",
                         "12:00–23:00"
                     ]
@@ -1031,7 +1062,7 @@
                     },
                     {
                         "open": 63.6905,
-                        "close": 71.4286
+                        "close": 70.8333
                     },
                     {
                         "open": 77.381,
@@ -1061,7 +1092,7 @@
                     },
                     {
                         "open": 63.6905,
-                        "close": 71.4286
+                        "close": 70.8333
                     },
                     {
                         "open": 77.381,
@@ -1078,7 +1109,7 @@
                         "11:00 am – 11:00 pm",
                         "11:00 am – 11:00 pm",
                         "11:00 am – 11:00 pm",
-                        "11:00 am – 12:00 am",
+                        "11:00 am – 11:00 pm",
                         "10:00 am – 6:00 pm",
                         "11:00 am – 11:00 pm"
                     ],
@@ -1087,7 +1118,7 @@
                         "11:00–23:00",
                         "11:00–23:00",
                         "11:00–23:00",
-                        "11:00–00:00",
+                        "11:00–23:00",
                         "10:00–18:00",
                         "11:00–23:00"
                     ]
@@ -1219,7 +1250,7 @@
                     },
                     {
                         "open": 66.0714,
-                        "close": 70.2381
+                        "close": 70.8333
                     }
                 ],
                 "day_sort_values": [
@@ -1235,7 +1266,7 @@
                     },
                     {
                         "open": 66.0714,
-                        "close": 70.2381
+                        "close": 70.8333
                     },
                     null,
                     null
@@ -1246,7 +1277,7 @@
                         "Closed",
                         "Closed",
                         "3:00 – 11:00 pm",
-                        "3:00 – 10:00 pm",
+                        "3:00 – 11:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -1255,7 +1286,7 @@
                         "Closed",
                         "Closed",
                         "15:00–23:00",
-                        "15:00–22:00",
+                        "15:00–23:00",
                         "Closed",
                         "Closed"
                     ]
@@ -1299,13 +1330,21 @@
                     "lat": 51.589601099999996,
                     "lng": -0.0406982
                 },
-                "keyframe_periods": [],
+                "keyframe_periods": [
+                    {
+                        "open": 67.2619,
+                        "close": 70.2381
+                    }
+                ],
                 "day_sort_values": [
                     null,
                     null,
                     null,
                     null,
-                    null,
+                    {
+                        "open": 67.2619,
+                        "close": 70.2381
+                    },
                     null,
                     null
                 ],
@@ -1315,7 +1354,7 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
+                        "5:00 – 10:00 pm",
                         "Closed",
                         "Closed"
                     ],
@@ -1324,7 +1363,7 @@
                         "Closed",
                         "Closed",
                         "Closed",
-                        "Closed",
+                        "17:00–22:00",
                         "Closed",
                         "Closed"
                     ]

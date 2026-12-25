@@ -290,6 +290,11 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-30": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Exale": {
@@ -347,6 +352,34 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-30": {
+            "time_text_sun_to_sat": "5:00 – 11:00 pm",
+            "time_text_sun_to_sat_24h": "17:00–23:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 3,
+                        "hour": 17,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 30
+                        }
+                    },
+                    "close": {
+                        "day": 3,
+                        "hour": 23,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 30
+                        }
+                    }
+                }
+            ]
         }
     },
     "East London Brewing": {
