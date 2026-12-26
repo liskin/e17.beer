@@ -245,6 +245,34 @@
                     }
                 }
             ]
+        },
+        "2026-12-31": {
+            "time_text_sun_to_sat": "12:00 pm – 1:30 am",
+            "time_text_sun_to_sat_24h": "12:00–01:30",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 12,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 1,
+                        "minute": 30,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
         }
     },
     "Hackney Church": {
@@ -295,6 +323,34 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-31": {
+            "time_text_sun_to_sat": "5:00 pm – 3:00 am",
+            "time_text_sun_to_sat_24h": "17:00–03:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 17,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 3,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
         }
     },
     "Exale": {
@@ -317,6 +373,34 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2026-12-31": {
+            "time_text_sun_to_sat": "12:00 pm – 2:00 am",
+            "time_text_sun_to_sat_24h": "12:00–02:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 12,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 2,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
         }
     },
     "Blackhorse Wines": {},
@@ -380,6 +464,34 @@
                     }
                 }
             ]
+        },
+        "2026-12-31": {
+            "time_text_sun_to_sat": "2:00 – 7:00 pm",
+            "time_text_sun_to_sat_24h": "14:00–19:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 14,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    },
+                    "close": {
+                        "day": 4,
+                        "hour": 19,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    }
+                }
+            ]
         }
     },
     "East London Brewing": {
@@ -399,6 +511,11 @@
             "periods": []
         },
         "2026-12-27": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-31": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -558,6 +675,34 @@
                     }
                 }
             ]
+        },
+        "2026-12-31": {
+            "time_text_sun_to_sat": "11:00 am – 1:00 am",
+            "time_text_sun_to_sat_24h": "11:00–01:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 11,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 1,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
         }
     },
     "Pressure Drop": {
@@ -567,6 +712,11 @@
             "periods": []
         },
         "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-27": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -619,6 +769,11 @@
             "periods": []
         },
         "2026-12-25": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2026-12-31": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
