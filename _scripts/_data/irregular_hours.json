@@ -65,6 +65,11 @@
                     }
                 }
             ]
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Pretty Decent": {
@@ -273,6 +278,34 @@
                     }
                 }
             ]
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "2:00 – 8:00 pm",
+            "time_text_sun_to_sat_24h": "14:00–20:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 5,
+                        "hour": 14,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 20,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
         }
     },
     "Hackney Church": {
@@ -351,6 +384,11 @@
                     }
                 }
             ]
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Exale": {
@@ -401,6 +439,11 @@
                     }
                 }
             ]
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Blackhorse Wines": {},
@@ -411,6 +454,11 @@
             "periods": []
         },
         "2026-12-26": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2027-01-01": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -492,6 +540,34 @@
                     }
                 }
             ]
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "2:00 pm – 12:00 am",
+            "time_text_sun_to_sat_24h": "14:00–00:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 5,
+                        "hour": 14,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    },
+                    "close": {
+                        "day": 6,
+                        "hour": 0,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 2
+                        }
+                    }
+                }
+            ]
         }
     },
     "East London Brewing": {
@@ -516,6 +592,11 @@
             "periods": []
         },
         "2026-12-31": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2027-01-01": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -703,6 +784,34 @@
                     }
                 }
             ]
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "11:00 am – 11:00 pm",
+            "time_text_sun_to_sat_24h": "11:00–23:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 5,
+                        "hour": 11,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 23,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
         }
     },
     "Pressure Drop": {
@@ -717,6 +826,11 @@
             "periods": []
         },
         "2026-12-27": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
+        },
+        "2027-01-01": {
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
@@ -760,6 +874,34 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2027-01-01": {
+            "time_text_sun_to_sat": "10:00 am – 12:00 am",
+            "time_text_sun_to_sat_24h": "10:00–00:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 5,
+                        "hour": 10,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    },
+                    "close": {
+                        "day": 6,
+                        "hour": 0,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 2
+                        }
+                    }
+                }
+            ]
         }
     },
     "Chevy's Pizza (Yonder)": {
