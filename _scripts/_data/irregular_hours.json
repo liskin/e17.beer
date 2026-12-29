@@ -923,6 +923,11 @@
             "time_text_sun_to_sat": "Closed",
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
+        },
+        "2027-01-03": {
+            "time_text_sun_to_sat": "Closed",
+            "time_text_sun_to_sat_24h": "Closed",
+            "periods": []
         }
     },
     "Blondies Taproom": {
