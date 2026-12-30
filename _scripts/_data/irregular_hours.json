@@ -755,7 +755,36 @@
             ]
         }
     },
-    "Tavern on the Hill": {},
+    "Tavern on the Hill": {
+        "2026-12-31": {
+            "time_text_sun_to_sat": "12:00 pm – 12:30 am",
+            "time_text_sun_to_sat_24h": "12:00–00:30",
+            "periods": [
+                {
+                    "open": {
+                        "day": 4,
+                        "hour": 12,
+                        "minute": 0,
+                        "date": {
+                            "year": 2026,
+                            "month": 12,
+                            "day": 31
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 0,
+                        "minute": 30,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    }
+                }
+            ]
+        }
+    },
     "Ferry Boat Inn": {
         "2026-12-24": {
             "time_text_sun_to_sat": "11:00 am – 12:00 am",
