@@ -103,7 +103,7 @@ jobs:
           err=$(
             gh pr create \
               --title='chore(hours): Update data' \
-              --body='(automatic PR)' \
+              --body="(automatic PR; run: <${GITHUB_RUN_URL}>)" \
               2>&1
           ) && ret=$? || ret=$?
           if (( ret )) && [[ "$err" != *"a pull request for branch"*"already exists:"* ]]; then
@@ -113,6 +113,7 @@ jobs:
           fi
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
       - name: Export changes bundle
         if: |
