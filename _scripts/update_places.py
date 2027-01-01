@@ -250,7 +250,7 @@ def process_irregular_hours(
                 #   current_time_text:                      12:00 – 8:00 pm
             ):
                 logging.warning(
-                    "Using stored irregular %s, cf. current %s",
+                    "Double-check mismatch: irregular %s vs current %s",
                     fmt(current_periods),
                     fmt(current_weekday_periods[weekday]),
                 )
