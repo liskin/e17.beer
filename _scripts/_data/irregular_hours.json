@@ -1043,5 +1043,35 @@
             "time_text_sun_to_sat_24h": "Closed",
             "periods": []
         }
+    },
+    "Black Horse Tap (ELB)": {
+        "2027-01-01": {
+            "time_text_sun_to_sat": "1:00 – 9:00 pm",
+            "time_text_sun_to_sat_24h": "13:00–21:00",
+            "periods": [
+                {
+                    "open": {
+                        "day": 5,
+                        "hour": 13,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 1
+                        }
+                    },
+                    "close": {
+                        "day": 5,
+                        "hour": 21,
+                        "minute": 0,
+                        "date": {
+                            "year": 2027,
+                            "month": 1,
+                            "day": 2
+                        }
+                    }
+                }
+            ]
+        }
     }
 }

@@ -767,6 +767,104 @@
                 }
             },
             {
+                "place_id": "ChIJDc5hy3sddkgRK4nyPXRJpH0",
+                "place_name": "Black Horse Tap (ELB)",
+                "url": "https://maps.google.com/?cid=9053441914525878571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+                "happy_hours": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                ],
+                "locals_url": null,
+                "location": {
+                    "lat": 51.5954541,
+                    "lng": -0.0417012
+                },
+                "keyframe_periods": [
+                    {
+                        "open": 7.1429,
+                        "close": 12.5
+                    },
+                    {
+                        "open": 66.6667,
+                        "close": 70.2381
+                    },
+                    {
+                        "open": 79.1667,
+                        "close": 83.9286
+                    },
+                    {
+                        "open": 92.8571,
+                        "close": 99.4048
+                    }
+                ],
+                "day_sort_values": [
+                    {
+                        "open": 7.1429,
+                        "close": 12.5
+                    },
+                    null,
+                    null,
+                    null,
+                    {
+                        "open": 66.6667,
+                        "close": 70.2381
+                    },
+                    {
+                        "open": 79.1667,
+                        "close": 83.9286
+                    },
+                    {
+                        "open": 92.8571,
+                        "close": 99.4048
+                    }
+                ],
+                "current_schedule": {
+                    "time_text_sun_to_sat": [
+                        "12:00 – 9:00 pm",
+                        "Closed",
+                        "Closed",
+                        "Closed",
+                        "4:00 – 10:00 pm",
+                        "1:00 – 9:00 pm",
+                        "12:00 – 11:00 pm"
+                    ],
+                    "time_text_sun_to_sat_24h": [
+                        "12:00–21:00",
+                        "Closed",
+                        "Closed",
+                        "Closed",
+                        "16:00–22:00",
+                        "13:00–21:00",
+                        "12:00–23:00"
+                    ]
+                },
+                "regular_schedule": {
+                    "time_text_sun_to_sat": [
+                        "12:00 – 9:00 pm",
+                        "Closed",
+                        "Closed",
+                        "Closed",
+                        "4:00 – 10:00 pm",
+                        "4:00 – 11:00 pm",
+                        "12:00 – 11:00 pm"
+                    ],
+                    "time_text_sun_to_sat_24h": [
+                        "12:00–21:00",
+                        "Closed",
+                        "Closed",
+                        "Closed",
+                        "16:00–22:00",
+                        "16:00–23:00",
+                        "12:00–23:00"
+                    ]
+                }
+            },
+            {
                 "place_id": "ChIJt44reHMddkgRK2rJwANEAyI",
                 "place_name": "Burnt Faith",
                 "url": "https://maps.google.com/?cid=2450877405129697835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
